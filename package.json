@@ -1,0 +1,26 @@
+{
+  "name": "kfa-aws-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "homepage": "https://frankyarnaud.github.io/kfa-aws-portfolio",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "sass": "latest"
+  }
+}
